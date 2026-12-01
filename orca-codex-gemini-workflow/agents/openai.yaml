@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orca 多智能体协作"
+  short_description: "通过 Orca 原生聊天协调 Codex 规划、CodeBuddy 执行与反重力最终审核"
+  default_prompt: "使用 $orca-codex-gemini-workflow 完成这项代码改动，通过 Orca 内置编排向原生聊天会话派工，全程使用简体中文。"
