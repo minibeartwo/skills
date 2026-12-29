@@ -1,0 +1,4 @@
+interface:
+  display_name: "可解释性方法代码规范"
+  short_description: "按项目目录规范编写和检查可解释性分析代码，统一进度条、日志及结果校验"
+  default_prompt: "使用 $interpretability-code，按现有项目结构编写或检查可解释性分析代码，复用公共模块并验证日志与结果。"
