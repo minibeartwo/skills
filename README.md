@@ -11,6 +11,7 @@
 | [project-diagrams-zh](project-diagrams-zh/SKILL.md) | 根据项目真实代码生成中文架构图、流程图和时序图 PNG，附图说明与代码依据，无需模型生图能力。 |
 | [interpretability-code](interpretability-code/SKILL.md) | 按现有项目结构编写和检查可解释性分析代码，统一进度条、日志及结果校验。 |
 | [code-refactor-and-generation](code-refactor-and-generation/SKILL.md) | 按固定目录重构或生成 Python 模型项目的代码，按实际方法和数据集组合组织文件，先提交修改计划，获批后实施和验证。 |
+| [context-handoff](context-handoff/SKILL.md) | 为新的 Codex 窗口生成本机交接文档，按会话逐页阅读历史记录，了解任务背景、进度和个人偏好后等待新指令。 |
 | [workbuddy-handoff](workbuddy-handoff/SKILL.md) | 将当前 Codex 任务的对话、执行记录和中间产物交给 WorkBuddy 桌面端继续处理。 |
 | [orca-codex-gemini-workflow](orca-codex-gemini-workflow/SKILL.md) | 在 Orca 原生聊天中协调 Codex 规划、CodeBuddy 使用 DeepSeek 执行和反重力终审。 |
 
@@ -35,6 +36,8 @@ git clone https://github.com/minibeartwo/skills.git
 <https://github.com/minibeartwo/skills/tree/main/interpretability-code>
 
 <https://github.com/minibeartwo/skills/tree/main/code-refactor-and-generation>
+
+<https://github.com/minibeartwo/skills/tree/main/context-handoff>
 
 <https://github.com/minibeartwo/skills/tree/main/workbuddy-handoff>
 
