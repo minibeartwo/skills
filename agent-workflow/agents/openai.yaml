@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用智能体工作流"
+  short_description: "按授权规划任务，调度多智能体，隔离批量输入并维护一份项目交接记录"
+  default_prompt: "使用 $agent-workflow 接续当前项目，先核对进度与授权，按需安排协作并交付可验证的结果。"
